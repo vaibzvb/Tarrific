@@ -1,0 +1,433 @@
+{
+  "company": "Voltline Motors",
+  "model": "V1 Electric",
+  "components": [
+    {
+      "id": "steel",
+      "name": "Steel body kit",
+      "sku": "V1-STL",
+      "quantity": 1,
+      "unit": "kit",
+      "hts": "F-7208.00",
+      "specs": [
+        "V1 stamped steel kit; 1 complete kit per vehicle",
+        "All suppliers, HTS labels and tariff rates are fictional simulation data."
+      ],
+      "suppliers": [
+        {
+          "id": "steel-a",
+          "name": "Steel body kit Supplier A",
+          "country": "Canada",
+          "location": "Canada \u00b7 fictional qualified industrial site",
+          "fob": "2000",
+          "freight": "100",
+          "rate": "0.10",
+          "qualified": true,
+          "reason": "V1 fit, safety and quality qualification complete",
+          "quote_id": "Q-STEEL-A-v1",
+          "quote_version": 1,
+          "valid_from": "2026-10-01",
+          "valid_to": "2026-12-31"
+        },
+        {
+          "id": "steel-b",
+          "name": "Steel body kit Supplier B",
+          "country": "United States",
+          "location": "United States \u00b7 fictional qualified industrial site",
+          "fob": "2050",
+          "freight": "100",
+          "rate": "0.10",
+          "qualified": true,
+          "reason": "V1 fit, safety and quality qualification complete",
+          "quote_id": "Q-STEEL-B-v1",
+          "quote_version": 1,
+          "valid_from": "2026-10-01",
+          "valid_to": "2026-12-31"
+        },
+        {
+          "id": "steel-c",
+          "name": "Steel body kit Supplier C",
+          "country": "Germany",
+          "location": "Germany \u00b7 fictional qualified industrial site",
+          "fob": "2100",
+          "freight": "100",
+          "rate": "0.10",
+          "qualified": true,
+          "reason": "V1 fit, safety and quality qualification complete",
+          "quote_id": "Q-STEEL-C-v1",
+          "quote_version": 1,
+          "valid_from": "2026-10-01",
+          "valid_to": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "battery",
+      "name": "Battery pack",
+      "sku": "V1-BAT",
+      "quantity": 1,
+      "unit": "pack",
+      "hts": "F-8507.60",
+      "specs": [
+        "75 kWh; 400 V; V1 mounting and BMS certified",
+        "All suppliers, HTS labels and tariff rates are fictional simulation data."
+      ],
+      "suppliers": [
+        {
+          "id": "battery-a",
+          "name": "Battery pack Supplier A",
+          "country": "China",
+          "location": "China \u00b7 fictional qualified industrial site",
+          "fob": "8000",
+          "freight": "300",
+          "rate": "0.10",
+          "qualified": true,
+          "reason": "V1 fit, safety and quality qualification complete",
+          "quote_id": "Q-BATTERY-A-v1",
+          "quote_version": 1,
+          "valid_from": "2026-10-01",
+          "valid_to": "2026-12-31"
+        },
+        {
+          "id": "battery-b",
+          "name": "Battery pack Supplier B",
+          "country": "South Korea",
+          "location": "South Korea \u00b7 fictional qualified industrial site",
+          "fob": "8300",
+          "freight": "200",
+          "rate": "0.05",
+          "qualified": true,
+          "reason": "V1 fit, safety and quality qualification complete",
+          "quote_id": "Q-BATTERY-B-v1",
+          "quote_version": 1,
+          "valid_from": "2026-10-01",
+          "valid_to": "2026-12-31"
+        },
+        {
+          "id": "battery-c",
+          "name": "Battery pack Supplier C",
+          "country": "Vietnam",
+          "location": "Vietnam \u00b7 fictional qualified industrial site",
+          "fob": "6500",
+          "freight": "150",
+          "rate": "0.05",
+          "qualified": false,
+          "reason": "Incompatible 800 V architecture and V1 mounting; excluded regardless of price",
+          "quote_id": "Q-BATTERY-C-v1",
+          "quote_version": 1,
+          "valid_from": "2026-10-01",
+          "valid_to": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "tires",
+      "name": "Tires",
+      "sku": "V1-TIR",
+      "quantity": 4,
+      "unit": "tire",
+      "hts": "F-4011.10",
+      "specs": [
+        "245/45 R19; V1 load and speed rating",
+        "All suppliers, HTS labels and tariff rates are fictional simulation data."
+      ],
+      "suppliers": [
+        {
+          "id": "tires-a",
+          "name": "Tires Supplier A",
+          "country": "Thailand",
+          "location": "Thailand \u00b7 fictional qualified industrial site",
+          "fob": "100",
+          "freight": "10",
+          "rate": "0.05",
+          "qualified": true,
+          "reason": "V1 fit, safety and quality qualification complete",
+          "quote_id": "Q-TIRES-A-v1",
+          "quote_version": 1,
+          "valid_from": "2026-10-01",
+          "valid_to": "2026-12-31"
+        },
+        {
+          "id": "tires-b",
+          "name": "Tires Supplier B",
+          "country": "United States",
+          "location": "United States \u00b7 fictional qualified industrial site",
+          "fob": "150",
+          "freight": "10",
+          "rate": "0.05",
+          "qualified": true,
+          "reason": "V1 fit, safety and quality qualification complete",
+          "quote_id": "Q-TIRES-B-v1",
+          "quote_version": 1,
+          "valid_from": "2026-10-01",
+          "valid_to": "2026-12-31"
+        },
+        {
+          "id": "tires-c",
+          "name": "Tires Supplier C",
+          "country": "Germany",
+          "location": "Germany \u00b7 fictional qualified industrial site",
+          "fob": "200",
+          "freight": "10",
+          "rate": "0.05",
+          "qualified": true,
+          "reason": "V1 fit, safety and quality qualification complete",
+          "quote_id": "Q-TIRES-C-v1",
+          "quote_version": 1,
+          "valid_from": "2026-10-01",
+          "valid_to": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "glass",
+      "name": "Glass set",
+      "sku": "V1-GLS",
+      "quantity": 1,
+      "unit": "kit",
+      "hts": "F-7007.11",
+      "specs": [
+        "V1 laminated safety glazing kit",
+        "All suppliers, HTS labels and tariff rates are fictional simulation data."
+      ],
+      "suppliers": [
+        {
+          "id": "glass-a",
+          "name": "Glass set Supplier A",
+          "country": "Mexico",
+          "location": "Mexico \u00b7 fictional qualified industrial site",
+          "fob": "600",
+          "freight": "60",
+          "rate": "0.05",
+          "qualified": true,
+          "reason": "V1 fit, safety and quality qualification complete",
+          "quote_id": "Q-GLASS-A-v1",
+          "quote_version": 1,
+          "valid_from": "2026-10-01",
+          "valid_to": "2026-12-31"
+        },
+        {
+          "id": "glass-b",
+          "name": "Glass set Supplier B",
+          "country": "United States",
+          "location": "United States \u00b7 fictional qualified industrial site",
+          "fob": "650",
+          "freight": "60",
+          "rate": "0.05",
+          "qualified": true,
+          "reason": "V1 fit, safety and quality qualification complete",
+          "quote_id": "Q-GLASS-B-v1",
+          "quote_version": 1,
+          "valid_from": "2026-10-01",
+          "valid_to": "2026-12-31"
+        },
+        {
+          "id": "glass-c",
+          "name": "Glass set Supplier C",
+          "country": "Germany",
+          "location": "Germany \u00b7 fictional qualified industrial site",
+          "fob": "700",
+          "freight": "60",
+          "rate": "0.05",
+          "qualified": true,
+          "reason": "V1 fit, safety and quality qualification complete",
+          "quote_id": "Q-GLASS-C-v1",
+          "quote_version": 1,
+          "valid_from": "2026-10-01",
+          "valid_to": "2026-12-31"
+        }
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "id": "tariff-notice",
+      "title": "Recorded battery duty increase",
+      "kind": "tariff",
+      "party": "Customs",
+      "contract": "TARIFF-V1",
+      "coverage": [
+        "batch-10"
+      ],
+      "version": 1,
+      "effective_from": "2026-10-01",
+      "effective_to": "2026-12-31",
+      "signed": true,
+      "content": "Fictional V1 battery tariff: incumbent origin duty rises from 10% to 20%; planned batch is ten vehicles. No real tariff advice."
+    },
+    {
+      "id": "historical-books",
+      "title": "Ten historical V1 vehicles",
+      "kind": "ledger",
+      "party": "Voltline Motors",
+      "contract": "V1-HISTORY",
+      "coverage": [
+        "historical-10"
+      ],
+      "version": 1,
+      "effective_from": "2026-10-01",
+      "effective_to": "2026-12-31",
+      "signed": true,
+      "content": "Ten cars produced: six sold, four in inventory. Historical refund receivable 10000 was credited entirely to tariff COGS; historical records are immutable. Cost before increase 16550 each.",
+      "sold": 6,
+      "inventory": 4,
+      "quantity": 10
+    },
+    {
+      "id": "refund-remittance",
+      "title": "Refund principal and interest remittance",
+      "kind": "remittance",
+      "party": "Customs",
+      "contract": "REFUND-V1",
+      "coverage": [
+        "historical-10"
+      ],
+      "version": 1,
+      "effective_from": "2026-10-01",
+      "effective_to": "2026-12-31",
+      "signed": true,
+      "content": "Booked receivable10000; nonrefundable2000; eligible principal8000; cash8200 includes interest200. Allocate eligible principal60% sold /40% inventory."
+    },
+    {
+      "id": "contract-a",
+      "title": "Dealer A actual duty and refund clause",
+      "kind": "contract",
+      "party": "Dealer A",
+      "contract": "DEALER-A-V1",
+      "coverage": [
+        "A-SOLD-1",
+        "A-SOLD-2",
+        "A-REPEAT-1",
+        "batch-10"
+      ],
+      "version": 1,
+      "effective_from": "2026-10-01",
+      "effective_to": "2026-12-31",
+      "signed": true,
+      "content": "Dealer A pays actual V1 duty changes and receives verified tariff refunds attributable to its invoices. Two sold cars x800 refund=1600. Later independent invoice A-REPEAT-1 has verified refund600. Future price equals20000 plus actual remaining duty delta."
+    },
+    {
+      "id": "contract-b",
+      "title": "Dealer B fixed-price agreement",
+      "kind": "contract",
+      "party": "Dealer B",
+      "contract": "DEALER-B-V1",
+      "coverage": [
+        "B-SOLD-1",
+        "batch-10"
+      ],
+      "version": 1,
+      "effective_from": "2026-10-01",
+      "effective_to": "2026-12-31",
+      "signed": true,
+      "content": "Dealer B future wholesale fixed at20000; no unilateral tariff surcharge. Historical refund language is ambiguous: human review required."
+    },
+    {
+      "id": "amendment-b",
+      "title": "Dealer B signed tariff amendment",
+      "kind": "amendment",
+      "party": "Dealer B",
+      "contract": "DEALER-B-V1",
+      "coverage": [
+        "batch-10"
+      ],
+      "version": 1,
+      "effective_from": "2026-10-01",
+      "effective_to": "2026-12-31",
+      "signed": true,
+      "content": "Recorded signed amendment: Dealer B allows the smaller of verified positive remaining duty increase and500 per V1 vehicle; no increase if sourcing eliminates the duty increase.",
+      "cap": "500"
+    },
+    {
+      "id": "waiver-b",
+      "title": "Dealer B exact refund waiver",
+      "kind": "waiver",
+      "party": "Dealer B",
+      "contract": "DEALER-B-V1",
+      "coverage": [
+        "B-SOLD-1"
+      ],
+      "version": 1,
+      "effective_from": "2026-10-01",
+      "effective_to": "2026-12-31",
+      "signed": true,
+      "content": "Recorded signed waiver: Dealer B waives the tariff refund claim for B-SOLD-1 only. Reviewed zero closure is appropriate."
+    },
+    {
+      "id": "wrong-party-waiver",
+      "title": "Dealer C waiver (does not cover B)",
+      "kind": "waiver",
+      "party": "Dealer C",
+      "contract": "DEALER-C-V1",
+      "coverage": [
+        "C-SOLD-1"
+      ],
+      "version": 1,
+      "effective_from": "2026-10-01",
+      "effective_to": "2026-12-31",
+      "signed": true,
+      "content": "Dealer C waives its own refund. This document cannot resolve Dealer B."
+    },
+    {
+      "id": "corrected-consumption",
+      "title": "Corrected consumption reconciliation",
+      "kind": "consumption",
+      "party": "Voltline Motors",
+      "contract": "V1-HISTORY",
+      "coverage": [
+        "historical-10"
+      ],
+      "version": 1,
+      "effective_from": "2026-10-01",
+      "effective_to": "2026-12-31",
+      "signed": true,
+      "content": "ERP correction for historical-10: seven of ten vehicles sold, three in inventory. Original Customs principal remains8000. Allocate5600 to COGS and2400 to inventory. ERP cannot change the Customs remittance.",
+      "principal": "8000",
+      "consumed": 7,
+      "received": 10
+    },
+    {
+      "id": "quote-b",
+      "title": "Qualified Battery B quote v1",
+      "kind": "quote",
+      "party": "Battery pack Supplier B",
+      "contract": "V1-BAT",
+      "coverage": [
+        "batch-10"
+      ],
+      "version": 1,
+      "effective_from": "2026-10-01",
+      "effective_to": "2026-12-31",
+      "signed": true,
+      "content": "Qualified 75kWh 400V V1 battery. FOB8300, duty5%=415, freight200; landed8915. Valid2026-10-01 through2026-12-31."
+    },
+    {
+      "id": "repeat-invoice",
+      "title": "Dealer A independent repeat invoice",
+      "kind": "invoice",
+      "party": "Dealer A",
+      "contract": "DEALER-A-V1",
+      "coverage": [
+        "A-REPEAT-1"
+      ],
+      "version": 1,
+      "effective_from": "2026-10-01",
+      "effective_to": "2026-12-31",
+      "signed": true,
+      "content": "Independent invoice A-REPEAT-1: recorded verified eligible tariff refund600; no earlier credit. Same contract-a version1.",
+      "eligible_refund": "600.00"
+    }
+  ],
+  "historical": {
+    "quantity": 10,
+    "sold": 6,
+    "inventory": 4,
+    "planned_batch": 10,
+    "booked_receivable": "10000",
+    "principal": "8000",
+    "interest": "200",
+    "dealer_a_sold": 2,
+    "refund_per_car": "800"
+  },
+  "disclaimer": "Fictional tariff rates, HTS classifications, suppliers, contracts and records. Not tax or legal advice."
+}

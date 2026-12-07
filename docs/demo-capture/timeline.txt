@@ -1,0 +1,33 @@
+0:00.1	INTRO start (trim the video here)
+0:02.2	screenshot 01-workspace-baseline.png
+0:08.0	NEW TARIFF
+0:11.9	screenshot 02-tariff-increase-cost-and-margin.png
+0:20.5	screenshot 03-car-exploded-battery-hover.png
+0:28.3	screenshot 04-agents-recorded-run.png
+0:29.8	SUPPLIER CHANGE
+0:32.6	screenshot 05-compare-suppliers.png
+0:36.0	screenshot 06-supplier-c-excluded.png
+0:40.3	screenshot 07-supplier-b-simulated.png
+0:41.8	CFO IN CONTROL
+0:45.1	screenshot 08-decisions-queue.png
+0:48.9	screenshot 09-dealer-b-proposal.png
+0:54.1	screenshot 10-pushback-no-evidence.png
+1:02.9	screenshot 11-agent-holds-20000.png
+1:06.2	screenshot 12-objection-retained.png
+1:12.4	screenshot 13-pushback-with-signed-amendment.png
+1:21.3	screenshot 14-agent-updates-20500.png
+1:24.5	screenshot 15-amendment-checks-passed.png
+1:25.5	REFUND
+1:38.8	screenshot 16-refund-agents-run.png
+1:43.6	screenshot 17-refund-decisions.png
+1:47.4	screenshot 18-refund-nonrefundable.png
+1:51.2	screenshot 19-approved-nonrefundable.png
+1:58.0	screenshot 20-refund-inventory.png
+2:01.8	screenshot 21-approved-inventory.png
+2:08.6	screenshot 22-refund-cash.png
+2:12.4	screenshot 23-approved-cash.png
+2:15.5	screenshot 24-refund-approved.png
+2:15.5	POLICY AND CLOSE
+2:19.3	screenshot 25-rules-active-2000-rule.png
+2:23.1	screenshot 26-policy-bulletin-watch.png
+2:26.1	END

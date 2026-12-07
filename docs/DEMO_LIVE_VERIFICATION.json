@@ -1,0 +1,35 @@
+{
+  "case_status": "review",
+  "responses": [
+    {
+      "model": "claude-sonnet-5-5",
+      "input_tokens": 1013,
+      "output_tokens": 75,
+      "stop_reason": "tool_use"
+    },
+    {
+      "model": "claude-sonnet-5-5",
+      "input_tokens": 5414,
+      "output_tokens": 465,
+      "stop_reason": "tool_use"
+    }
+  ],
+  "elapsed_seconds": 6.99,
+  "tools": [
+    "inspect_records",
+    "calculate",
+    "handoff"
+  ],
+  "decisions": [
+    {
+      "kind": "supplier",
+      "amount": "985.00",
+      "unresolved": false,
+      "status": "pending"
+    }
+  ],
+  "errors": [],
+  "journal_entries": 1,
+  "shared_demo_modified": false,
+  "apify_runs": 0
+}

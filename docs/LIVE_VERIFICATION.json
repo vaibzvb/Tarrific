@@ -1,0 +1,93 @@
+{
+  "attempts": [
+    {
+      "elapsed_seconds": 7.17,
+      "http": 200,
+      "model_responses": [
+        {
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 1000,
+          "output_tokens": 75,
+          "stop_reason": "tool_use"
+        },
+        {
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 5403,
+          "output_tokens": 519,
+          "stop_reason": "tool_use"
+        }
+      ],
+      "case_status": "blocked",
+      "decisions": [],
+      "tools": [
+        "inspect_records",
+        "calculate"
+      ],
+      "errors": [
+        {
+          "error_type": "ValueError",
+          "reason": "Missing configuration, bounded tool budget reached, invalid tool request, or provider failure. No automatic retry."
+        }
+      ]
+    },
+    {
+      "elapsed_seconds": 6.49,
+      "http": 200,
+      "model_responses": [
+        {
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 1000,
+          "output_tokens": 75,
+          "stop_reason": "tool_use",
+          "tools": [
+            {
+              "name": "inspect_records",
+              "keys": [],
+              "text_length": 0,
+              "kind": null
+            },
+            {
+              "name": "calculate",
+              "keys": [
+                "kind"
+              ],
+              "text_length": 0,
+              "kind": "supplier"
+            }
+          ]
+        },
+        {
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 5403,
+          "output_tokens": 429,
+          "stop_reason": "tool_use",
+          "tools": [
+            {
+              "name": "handoff",
+              "keys": [
+                "text"
+              ],
+              "text_length": 935,
+              "kind": null
+            }
+          ]
+        }
+      ],
+      "case_status": "review",
+      "decisions": [
+        {
+          "kind": "supplier",
+          "amount": "985.00",
+          "unresolved": false
+        }
+      ],
+      "tools": [
+        "inspect_records",
+        "calculate",
+        "handoff"
+      ],
+      "errors": []
+    }
+  ],
+  "total_model_responses": 4
+}

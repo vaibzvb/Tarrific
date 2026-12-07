@@ -1,0 +1,28 @@
+{
+  "actor": "likhith_ramesha~my-actor",
+  "scope": "headings-only",
+  "run_id": "a3Pa9HA5YhkqdifJD",
+  "cost_usd": "0.00009317332890960906",
+  "remaining_budget": "0.99990682667109039094",
+  "snapshot": {
+    "actor": "likhith_ramesha~my-actor",
+    "build": "kGYMNXyleQHzPJrOW",
+    "change": "first-import",
+    "dataset_id": "xsnTmlgb380apNP6R",
+    "hash": "21ec03f1e0c9cdc86d01cd05d3babeefa37e50d7da1fcaaf3a044c7510afc734",
+    "id": "source-c172eed73d6c4559",
+    "kind": "policy-watch",
+    "launch_id": "launch-b884aa6b2ce6497d",
+    "party": "U.S. Customs and Border Protection",
+    "preflight_hash": "94f654f53969bea27d30e9cd27f1d6be55c039d00fc190037722cb0339f98511",
+    "publication": null,
+    "retrieved_at": "2026-10-25T12:15:46.565463+00:00",
+    "run_id": "a3Pa9HA5YhkqdifJD",
+    "scope": "headings-only",
+    "title": "CSMS # 68340863 - UPDATE - Consolidated Administration and Processing of Entries (CAPE) for IEEPA Refunds, April 20, 2026, Deployment",
+    "url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/412cc7f",
+    "version": 1
+  },
+  "anthropic_calls_this_followup": 0,
+  "actor_launches_this_followup": 1
+}
